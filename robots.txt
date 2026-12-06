@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://nguyenducnhat1012014.github.io/rau-cai-sach-7c/sitemap.xml
