@@ -1,5 +1,9 @@
 /* TEAM */
-Group: Nhóm 1 — Lớp 7C (Rin, Bảo, Phát, Hoàng Khôi, Bảo Khôi, Phong, Đức Nhật, Thắng)
-School: Trường TH&THCS Phúc Đồng, Xã Hương Bình, Tỉnh Hà Tĩnh
-Author & Developer: Nguyễn Đức Nhật
-Site: https://nguyenducnhat1012014.github.io/rau-cai-sach-7c/
+Author: Nguyễn Đức Nhật
+Role: Học sinh lớp 7C — Trường TH&THCS Phúc Đồng
+Location: Xã Hương Bình, Tỉnh Hà Tĩnh, Việt Nam
+Site: https://nguyenducnhat1012014.github.io/
+
+/* TECHNOLOGY */
+Standards: HTML5, CSS3, JavaScript, Schema.org JSON-LD, Web App Manifest
+Hosting: GitHub Pages (HTTPS)

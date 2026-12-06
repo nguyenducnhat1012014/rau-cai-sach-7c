@@ -1,10 +1,10 @@
 {
-  "name": "Dự án trồng rau sạch lớp 7C",
-  "short_name": "Rau sạch 7C",
-  "start_url": "/rau-cai-sach-7c/",
+  "name": "Nguyễn Đức Nhật — Định hướng Công an Công nghệ thông tin",
+  "short_name": "Đức Nhật",
+  "start_url": "/",
   "display": "standalone",
-  "background_color": "#051610",
-  "theme_color": "#051610",
+  "background_color": "#050811",
+  "theme_color": "#050811",
   "icons": [
     {
       "src": "favicon.png",

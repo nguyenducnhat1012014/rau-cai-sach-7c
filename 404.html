@@ -3,8 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>404 — Không tìm thấy trang | Dự án trồng rau sạch lớp 7C</title>
+  <title>404 — Không tìm thấy trang | Nguyễn Đức Nhật</title>
   <style>
+    :root {
+      --bg: #050811;
+      --surface: rgba(11, 17, 32, 0.88);
+      --primary: #38bdf8;
+      --secondary: #34d399;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: rgba(56, 189, 248, 0.35);
+      --glow: rgba(56, 189, 248, 0.28);
+      --g1: rgba(56, 189, 248, 0.16);
+      --g2: rgba(52, 211, 153, 0.14);
+    }
+    body.holiday-tet {
+      --bg: #170406; --surface: rgba(40, 9, 13, 0.88); --primary: #fbbf24; --secondary: #ef4444;
+      --text: #fef2f2; --muted: #fca5a5; --border: rgba(251, 191, 36, 0.42); --glow: rgba(251, 191, 36, 0.28);
+      --g1: rgba(251, 191, 36, 0.2); --g2: rgba(220, 38, 38, 0.22);
+    }
+    body.holiday-noel {
+      --bg: #04130d; --surface: rgba(9, 32, 22, 0.88); --primary: #4ade80; --secondary: #f87171;
+      --text: #f0fdf4; --muted: #a7f3d0; --border: rgba(134, 239, 172, 0.38); --glow: rgba(74, 222, 128, 0.26);
+      --g1: rgba(220, 38, 38, 0.16); --g2: rgba(34, 197, 94, 0.2);
+    }
+    body.holiday-halloween {
+      --bg: #0b0512; --surface: rgba(23, 12, 38, 0.88); --primary: #fb923c; --secondary: #c084fc;
+      --text: #faf5ff; --muted: #c4b5fd; --border: rgba(192, 132, 252, 0.38); --glow: rgba(249, 115, 22, 0.28);
+      --g1: rgba(249, 115, 22, 0.22); --g2: rgba(168, 85, 247, 0.24);
+    }
+    body.holiday-national {
+      --bg: #170405; --surface: rgba(38, 8, 10, 0.88); --primary: #facc15; --secondary: #ef4444;
+      --text: #fef2f2; --muted: #fca5a5; --border: rgba(250, 204, 21, 0.4); --glow: rgba(250, 204, 21, 0.26);
+      --g1: rgba(250, 204, 21, 0.2); --g2: rgba(218, 37, 29, 0.22);
+    }
+    body.holiday-flower {
+      --bg: #170511; --surface: rgba(38, 10, 29, 0.88); --primary: #f472b6; --secondary: #c084fc;
+      --text: #fdf2f8; --muted: #f9a8d4; --border: rgba(244, 114, 182, 0.38); --glow: rgba(244, 114, 182, 0.26);
+      --g1: rgba(244, 114, 182, 0.22); --g2: rgba(168, 85, 247, 0.2);
+    }
+    body.holiday-midautumn {
+      --bg: #060d20; --surface: rgba(13, 25, 56, 0.88); --primary: #fbbf24; --secondary: #f97316;
+      --text: #fefce8; --muted: #cbd5e1; --border: rgba(251, 191, 36, 0.38); --glow: rgba(251, 191, 36, 0.28);
+      --g1: rgba(251, 191, 36, 0.26); --g2: rgba(56, 189, 248, 0.16);
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       min-height: 100vh;
@@ -13,46 +55,48 @@
       justify-content: center;
       padding: 20px;
       font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-      background: radial-gradient(circle at 20% 20%, rgba(16, 185, 129, 0.2), transparent 45%),
-                  radial-gradient(circle at 80% 80%, rgba(52, 211, 153, 0.16), transparent 45%),
-                  #051610;
-      color: #f0fdf4;
+      background: radial-gradient(circle at 20% 20%, var(--g1), transparent 45%),
+                  radial-gradient(circle at 80% 80%, var(--g2), transparent 45%),
+                  var(--bg);
+      color: var(--text);
       user-select: none;
+      transition: background 0.3s ease, color 0.3s ease;
     }
     .card {
       max-width: 520px;
       width: 100%;
-      background: rgba(9, 32, 22, 0.88);
-      border: 1px solid rgba(52, 211, 153, 0.4);
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 24px;
       padding: 36px 28px;
       text-align: center;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
       backdrop-filter: blur(14px);
     }
     .tag {
       display: inline-block;
       padding: 4px 12px;
       border-radius: 999px;
-      background: rgba(16, 185, 129, 0.16);
-      border: 1px solid rgba(52, 211, 153, 0.38);
-      color: #34d399;
-      font-size: 0.8rem;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      font-size: 0.78rem;
       font-weight: 700;
+      letter-spacing: 0.05em;
       margin-bottom: 14px;
     }
     h1 {
       font-size: clamp(3.2rem, 10vw, 4.8rem);
       font-weight: 800;
       line-height: 1.05;
-      background: linear-gradient(90deg, #ffffff, #4ade80, #a7f3d0);
+      background: linear-gradient(90deg, #ffffff, var(--primary), var(--secondary));
       -webkit-background-clip: text;
       background-clip: text;
       -webkit-text-fill-color: transparent;
       margin-bottom: 10px;
     }
-    h2 { font-size: 1.22rem; margin-bottom: 10px; color: #dcfce7; }
-    p { font-size: 0.94rem; color: #a7f3d0; line-height: 1.6; margin-bottom: 24px; }
+    h2 { font-size: 1.25rem; margin-bottom: 10px; color: var(--text); }
+    p { font-size: 0.94rem; color: var(--muted); line-height: 1.6; margin-bottom: 24px; }
     .actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
     a {
       text-decoration: none;
@@ -60,23 +104,23 @@
       border-radius: 999px;
       font-weight: 700;
       font-size: 0.9rem;
-      transition: transform 0.2s ease;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
     .btn-primary {
-      background: linear-gradient(135deg, #22c55e, #10b981);
-      color: #052e16;
-      box-shadow: 0 8px 24px rgba(16, 185, 129, 0.3);
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #050811;
+      box-shadow: 0 8px 24px var(--glow);
     }
     .btn-secondary {
-      background: rgba(255, 255, 255, 0.07);
-      color: #f0fdf4;
-      border: 1px solid rgba(134, 239, 172, 0.32);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border: 1px solid var(--border);
     }
     a:hover { transform: translateY(-2px); }
     .credit {
       margin-top: 22px;
       font-size: 0.76rem;
-      color: #34d399;
+      color: var(--primary);
       opacity: 0.85;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
     }
@@ -85,15 +129,103 @@
 </head>
 <body>
   <main class="card">
-    <span class="tag">🌱 DỰ ÁN TRỒNG RAU SẠCH · LỚP 7C</span>
+    <span class="tag" id="err-tag">🛡️ HUD · ERROR 404</span>
     <h1>404</h1>
-    <h2>Không tìm thấy trang bài trình chiếu này</h2>
-    <p>Đường dẫn bạn vừa mở không tồn tại. Bấm nút bên dưới để quay lại bài thuyết trình của Nhóm 1 — Lớp 7C Trường TH&amp;THCS Phúc Đồng nhé.</p>
+    <h2>Không tìm thấy đường dẫn này</h2>
+    <p>Có thể liên kết bạn vừa nhập bị sai hoặc trang đã được chuyển đi. Bấm nút bên dưới để quay lại trang cá nhân của Nguyễn Đức Nhật nhé.</p>
     <div class="actions">
-      <a class="btn-primary" href="https://nguyenducnhat1012014.github.io/rau-cai-sach-7c/">🥬 Mở bài thuyết trình</a>
-      <a class="btn-secondary" href="https://nguyenducnhat1012014.github.io/">🏠 Trang cá nhân Đức Nhật</a>
+      <a class="btn-primary" href="https://nguyenducnhat1012014.github.io/">🏠 Về trang chủ</a>
+      <a class="btn-secondary" href="https://nguyenducnhat1012014.github.io/rau-cai-sach-7c/">🌱 Xem dự án lớp 7C</a>
     </div>
     <div class="credit">Created by Duc Nhat</div>
   </main>
+
+  <script>
+    (function () {
+      const classes = ['holiday-tet', 'holiday-noel', 'holiday-halloween', 'holiday-national', 'holiday-flower', 'holiday-midautumn'];
+      const tag = document.getElementById('err-tag');
+      function jdFromDate(dd, mm, yy) {
+        const a = Math.floor((14 - mm) / 12), y = yy + 4800 - a, m = mm + 12 * a - 3;
+        let jd = dd + Math.floor((153 * m + 2) / 5) + 365 * y + Math.floor(y / 4) - Math.floor(y / 100) + Math.floor(y / 400) - 32045;
+        if (jd < 2299161) jd = dd + Math.floor((153 * m + 2) / 5) + 365 * y + Math.floor(y / 4) - 32083;
+        return jd;
+      }
+      function jdToDate(jd) {
+        let a, b, c;
+        if (jd > 2299160) { a = jd + 32044; b = Math.floor((4 * a + 3) / 146097); c = a - Math.floor((b * 146097) / 4); }
+        else { b = 0; c = jd + 32082; }
+        const d = Math.floor((4 * c + 3) / 1461), e = c - Math.floor((1461 * d) / 4), m = Math.floor((5 * e + 2) / 153);
+        return [e - Math.floor((153 * m + 2) / 5) + 1, m + 3 - 12 * Math.floor(m / 10), b * 100 + d - 4800 + Math.floor(m / 10)];
+      }
+      function getNewMoonDay(k, tz) {
+        const T = k / 1236.85, T2 = T * T, T3 = T2 * T, dr = Math.PI / 180;
+        const Jd1 = 2415020.75933 + 29.53058868 * k + 0.0001178 * T2 - 0.000000155 * T3 + 0.00033 * Math.sin((166.56 + 132.87 * T - 0.009173 * T2) * dr);
+        const M = 359.2242 + 29.10535608 * k - 0.0000333 * T2 - 0.00000347 * T3, Mpr = 306.0253 + 385.81691806 * k + 0.0107306 * T2 + 0.00001236 * T3, F = 21.2964 + 390.67050646 * k - 0.0016528 * T2 - 0.00000239 * T3;
+        const C1 = (0.1734 - 0.000393 * T) * Math.sin(M * dr) + 0.0021 * Math.sin(2 * dr * M) - 0.4068 * Math.sin(Mpr * dr) + 0.0161 * Math.sin(dr * 2 * Mpr) - 0.0004 * Math.sin(dr * 3 * Mpr) + 0.0104 * Math.sin(dr * 2 * F) - 0.0051 * Math.sin(dr * (M + Mpr)) - 0.0074 * Math.sin(dr * (M - Mpr)) + 0.0004 * Math.sin(dr * (2 * F + M)) - 0.0004 * Math.sin(dr * (2 * F - M)) - 0.0006 * Math.sin(dr * (2 * F + Mpr)) + 0.0010 * Math.sin(dr * (2 * F - Mpr)) + 0.0005 * Math.sin(dr * (2 * Mpr + M));
+        const deltat = T < -11 ? 0.001 + 0.000839 * T + 0.0002261 * T2 - 0.00000845 * T3 - 0.000000081 * T * T3 : -0.000278 + 0.000265 * T + 0.000262 * T2;
+        return Math.floor(Jd1 + C1 - deltat + 0.5 + tz / 24);
+      }
+      function getSunLongitude(jdn, tz) {
+        const T = (jdn - 2451545.5 - tz / 24) / 36525, T2 = T * T, dr = Math.PI / 180;
+        const M = 357.52910 + 35999.05030 * T - 0.0001559 * T2 - 0.00000048 * T * T2, L0 = 280.46645 + 36000.76983 * T + 0.0003032 * T2;
+        const DL = (1.914600 - 0.004817 * T - 0.000014 * T2) * Math.sin(dr * M) + (0.019993 - 0.000101 * T) * Math.sin(dr * 2 * M) + 0.000290 * Math.sin(dr * 3 * M);
+        let L = (L0 + DL) * dr; L -= Math.PI * 2 * Math.floor(L / (Math.PI * 2));
+        return Math.floor((L / Math.PI) * 6);
+      }
+      function getLunarMonth11(yy, tz) {
+        const off = jdFromDate(31, 12, yy) - 2415021;
+        let nm = getNewMoonDay(Math.floor(off / 29.530588853), tz);
+        if (getSunLongitude(nm, tz) >= 9) nm = getNewMoonDay(Math.floor(off / 29.530588853) - 1, tz);
+        return nm;
+      }
+      function getLeapMonthOffset(a11, tz) {
+        const k = Math.floor((a11 - 2415021.076998695) / 29.530588853 + 0.5);
+        let last = 0, i = 1, arc = getSunLongitude(getNewMoonDay(k + i, tz), tz);
+        do { last = arc; i++; arc = getSunLongitude(getNewMoonDay(k + i, tz), tz); } while (arc !== last && i < 14);
+        return i - 1;
+      }
+      function lunarToSolarDate(lDay, lMonth, lYear) {
+        const tz = 7, a11 = lMonth < 11 ? getLunarMonth11(lYear - 1, tz) : getLunarMonth11(lYear, tz), b11 = lMonth < 11 ? getLunarMonth11(lYear, tz) : getLunarMonth11(lYear + 1, tz);
+        const k = Math.floor(0.5 + (a11 - 2415021.076998695) / 29.530588853);
+        let off = lMonth - 11; if (off < 0) off += 12;
+        if (b11 - a11 > 365 && off >= getLeapMonthOffset(a11, tz)) off += 1;
+        const [sd, sm, sy] = jdToDate(getNewMoonDay(k + off, tz) + lDay - 1);
+        return new Date(sy, sm - 1, sd, 0, 0, 0);
+      }
+      function daysDiff(a, b) {
+        return Math.round((Date.UTC(b.getFullYear(), b.getMonth(), b.getDate()) - Date.UTC(a.getFullYear(), a.getMonth(), a.getDate())) / 86400000);
+      }
+      function applyTheme(dObj) {
+        document.body.classList.remove(...classes);
+        const y = dObj.getFullYear(), m = dObj.getMonth() + 1, d = dObj.getDate(), mmdd = m * 100 + d;
+        let match = null;
+        for (const ty of [y, y + 1]) {
+          const diff = daysDiff(dObj, lunarToSolarDate(1, 1, ty));
+          if (diff <= 21 && diff >= -5) { match = { cls: 'holiday-tet', label: '🧧 TẾT NGUYÊN ĐÁN · ERROR 404' }; break; }
+        }
+        if (!match && (mmdd >= 1229 || mmdd <= 102)) match = { cls: 'holiday-tet', label: '🎆 NĂM MỚI · ERROR 404' };
+        if (!match) {
+          const diff = daysDiff(dObj, lunarToSolarDate(15, 8, y));
+          if (diff <= 5 && diff >= -1) match = { cls: 'holiday-midautumn', label: '🌕 TRUNG THU · ERROR 404' };
+        }
+        if (!match && mmdd >= 211 && mmdd <= 215) match = { cls: 'holiday-flower', label: '💖 VALENTINE · ERROR 404' };
+        if (!match && mmdd >= 305 && mmdd <= 309) match = { cls: 'holiday-flower', label: '🌷 08/03 · ERROR 404' };
+        if (!match && mmdd >= 426 && mmdd <= 502) match = { cls: 'holiday-national', label: '🇻🇳 30/04 — 01/05 · ERROR 404' };
+        if (!match && mmdd >= 828 && mmdd <= 903) match = { cls: 'holiday-national', label: '🇻🇳 QUỐC KHÁNH 02/09 · ERROR 404' };
+        if (!match && mmdd >= 1017 && mmdd <= 1021) match = { cls: 'holiday-flower', label: '🪷 20/10 · ERROR 404' };
+        if (!match && ((mmdd >= 1026 && mmdd <= 1031) || mmdd === 1101)) match = { cls: 'holiday-halloween', label: '🎃 HALLOWEEN · ERROR 404' };
+        if (!match && mmdd >= 1218 && mmdd <= 1226) match = { cls: 'holiday-noel', label: '🎄 GIÁNG SINH · ERROR 404' };
+
+        if (match) {
+          document.body.classList.add(match.cls);
+          if (tag) tag.textContent = match.label;
+        } else if (tag) {
+          tag.textContent = '🛡️ HUD · ERROR 404';
+        }
+      }
+      applyTheme(new Date());
+      window.testHoliday = function (s) { applyTheme(s ? new Date(s + 'T12:00:00') : new Date()); };
+    })();
+  </script>
 </body>
 </html>
