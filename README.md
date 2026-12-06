@@ -1,20 +1,33 @@
-# 🌐 Trang Cá Nhân — Nguyễn Đức Nhật
+# 🌱 Dự Án Trồng Rau Sạch Lớp 7C — Nhóm 1
 
-Trang thông tin cá nhân phi thương mại giới thiệu quá trình học tập, chứng nhận, dự án thực hành và định hướng **Công an Công nghệ thông tin** của **Nguyễn Đức Nhật** (Học sinh lớp 7C, Trường TH&THCS Phúc Đồng, Xã Hương Bình, Tỉnh Hà Tĩnh).
+Bài thuyết trình tương tác tổng kết quá trình gieo hạt, chăm sóc và thu hoạch rau cải sạch trong 6 ngày của **Nhóm 1 — Lớp 7C, Trường TH&THCS Phúc Đồng**.
 
-🔗 **Xem trực tiếp:** [https://nguyenducnhat1012014.github.io/](https://nguyenducnhat1012014.github.io/)
+🔗 **Xem trực tiếp:** <https://nguyenducnhat1012014.github.io/rau-cai-sach-7c/>
 
-## ✨ Điểm nổi bật
-- **Giao diện Cyber HUD hiện đại:** Hỗ trợ chế độ Sáng/Tối, hiệu ứng cuộn mượt và tương thích điện thoại lẫn máy tính.
-- **Chủ đề Lễ hội tự động vĩnh viễn:** Tự động chuyển màu sắc, nền và hiệu ứng (Tết Nguyên Đán với lịch Âm tự tính, Giáng Sinh, Trung Thu, Halloween, 30/4–1/5, 2/9, 8/3, 20/10, 20/11...) không cần chỉnh thủ công.
-- **Chứng nhận & Dự án:** Lưu trữ các chứng nhận VioEdu (có phóng to) và dòng thời gian dự án học tập.
-- **Tuân thủ quyền riêng tư & bảo mật:** Áp dụng cơ chế đồng ý chủ động cho biểu mẫu liên hệ và cookie thống kê phù hợp với Luật số 91/2025/QH15 và Nghị định 147/2024/NĐ-CP.
+🏠 **Trang cá nhân tác giả:** [https://nguyenducnhat1012014.github.io/](https://nguyenducnhat1012014.github.io/)
+
+## 👥 Thành viên Nhóm 1
+
+* **Đội trưởng:** Rin
+
+* **Thành viên:** Bảo, Phát, Hoàng Khôi, Bảo Khôi, Phong, Đức Nhật, Thắng
+
+## ✨ Tính năng nổi bật
+
+* **13 slide trình chiếu mượt mà:** Hỗ trợ cuộn chuột, phím mũi tên, tự động phát (`P`) và chế độ toàn màn hình (`F`).
+
+* **Tư liệu thực tế:** Ảnh chụp tập thể gắn thẻ tên từng thành viên, video gieo hạt ngày đầu và nhật ký ảnh 6 ngày kèm biểu đồ tăng trưởng.
+
+* **Hiệu ứng trình chiếu:** Thanh tiến độ mầm cây (`🌱 → 🌿 → 🥬`), pháo hoa chúc mừng (`B`), âm thanh bật/tắt (`M`) và hộp thoại hướng dẫn sử dụng.
+
+* **Quyền riêng tư:** Cookie thống kê mặc định tắt và chỉ hoạt động khi người xem bấm đồng ý.
 
 ## 📁 Cấu trúc thư mục
-- `index.html` — Trang web cá nhân chính
-- `404.html` — Trang báo lỗi đường dẫn thân thiện
-- `SECURITY.md` — Chính sách bảo mật & bảo vệ dữ liệu cá nhân
-- `sitemap.xml` & `robots.txt` — Tối ưu lập chỉ mục trên Google Tìm kiếm
 
----
+* `index.html` — Bài thuyết trình 13 slide
+
+* `404.html` — Trang báo lỗi đường dẫn
+
+* `sitemap.xml` & `robots.txt` — Hỗ trợ Google Tìm kiếm lập chỉ mục
+
 *Created by Duc Nhat*
